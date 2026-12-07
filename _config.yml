@@ -1,0 +1,16 @@
+title: Kingdom Death - Survivors Wiki
+description: The wiki for the Kingdom Death - Survivors modpack (Minecraft 1.21.1, NeoForge). Monsters, gear, settlements and the custom mods.
+remote_theme: just-the-docs/just-the-docs@v0.10.0
+color_scheme: dark
+search_enabled: true
+heading_anchors: true
+aux_links:
+  "Download on CurseForge":
+    - "https://www.curseforge.com/minecraft/modpacks/kingdom-death-survivors"
+aux_links_new_tab: true
+footer_content: "Kingdom Death: Monster belongs to Adam Poots / Kingdom Death. This is a fan-made modpack and isn't affiliated with them."
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+exclude:
+  - README.md
