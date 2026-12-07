@@ -9,7 +9,7 @@ Three small mods I made for the pack. They're all on CurseForge and the pack pul
 
 ## KDM Compat (KubeJS Bridge)
 
-[CurseForge page](https://www.curseforge.com/minecraft/mc-mods/kdm-compat)
+[CurseForge page](https://www.curseforge.com/minecraft/mc-mods/kdm-compat-kubejs-bridge)
 
 A pile of small fixes that let this many mods live together. **Each fix switches itself off if the mod it patches isn't installed**, so it's safe in other packs too. Needs KubeJS and GeckoJS.
 
